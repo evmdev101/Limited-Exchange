@@ -32,6 +32,65 @@ button, input { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
 
+.exchange-notice {
+  position: fixed;
+  width: min(460px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 40px 28px 24px;
+  overflow-y: auto;
+  border: 1px solid color-mix(in srgb, var(--red) 50%, var(--border));
+  border-radius: 20px;
+  color: var(--fg);
+  background: var(--panel);
+  box-shadow: 0 24px 90px #0008;
+  text-align: center;
+}
+.exchange-notice::backdrop { background: #02040cd1; backdrop-filter: blur(8px); }
+.exchange-notice-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--fg);
+  font-size: 26px;
+  cursor: pointer;
+}
+.exchange-notice-close:hover { background: color-mix(in srgb, var(--fg) 10%, transparent); }
+.exchange-notice-label { color: var(--red); font-size: 11px; font-weight: 800; letter-spacing: .16em; }
+.exchange-notice h2 { margin: 16px 0 12px; font-size: clamp(26px, 6vw, 34px); line-height: 1.15; }
+.exchange-notice p { margin: 0 0 26px; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.exchange-notice-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 12px 18px;
+  border: 1px solid var(--red);
+  border-radius: 10px;
+  color: var(--fg);
+  background: color-mix(in srgb, var(--red) 22%, var(--panel));
+  font-weight: 800;
+  text-decoration: none;
+}
+.exchange-notice-link:hover { background: color-mix(in srgb, var(--red) 35%, var(--panel)); }
+.exchange-notice-dismiss {
+  min-height: 44px;
+  margin-top: 12px;
+  padding: 8px 12px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  cursor: pointer;
+}
+.exchange-notice-dismiss:hover { color: var(--fg); }
+
 .site-shell {
   position: relative;
   z-index: 1;

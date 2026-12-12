@@ -15,6 +15,7 @@ import {
   type Hash,
 } from "viem";
 import ThemePicker from "./ThemePicker";
+import ExchangeNotice from "./ExchangeNotice";
 
 const pulsechain = defineChain({
   id: 369,
@@ -1318,6 +1319,7 @@ export default function Home() {
 
   return (
     <main className="site-shell">
+      <ExchangeNotice />
       <header className="topbar">
         <div className="nav-left" aria-label="Community links">
           <a className="social-icon" href="https://t.me/+Ruw3dQPRTv00NDRl" target="_blank" rel="noreferrer" aria-label="Telegram">
